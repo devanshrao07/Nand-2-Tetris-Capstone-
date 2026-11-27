@@ -1,10 +1,1 @@
-BLACK = 6
-COL = 24
-COLOR = 16
-COLS = 19
-DRAW = 12
-LOOP = 0
-PTR = 17
-ROW = 20
-ROWS = 18
-WHITE = 10
+END = 6
